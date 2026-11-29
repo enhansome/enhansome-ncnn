@@ -16,10 +16,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T15:11:17Z",
-            "open_issues": 1331,
+            "open_issues": 1332,
             "owner": "Tencent",
             "repo": "ncnn",
-            "stars": 24109,
+            "stars": 24110,
             "topics": [
               "android",
               "arm-neon",
@@ -58,10 +58,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T15:11:17Z",
-            "open_issues": 1331,
+            "open_issues": 1332,
             "owner": "Tencent",
             "repo": "ncnn",
-            "stars": 24109,
+            "stars": 24110,
             "topics": [
               "android",
               "arm-neon",
@@ -719,7 +719,7 @@
                 "open_issues": 95,
                 "owner": "AaronFeng753",
                 "repo": "Waifu2x-Extension-GUI",
-                "stars": 17277,
+                "stars": 17283,
                 "topics": [
                   "anime",
                   "anime4k",
@@ -761,7 +761,7 @@
                 "open_issues": 83,
                 "owner": "nihui",
                 "repo": "waifu2x-ncnn-vulkan",
-                "stars": 3522,
+                "stars": 3521,
                 "topics": [
                   "amd",
                   "gpu",
@@ -981,7 +981,7 @@
                 "open_issues": 183,
                 "owner": "n00mkrad",
                 "repo": "flowframes",
-                "stars": 2103,
+                "stars": 2104,
                 "topics": [
                   "dain",
                   "gui",
@@ -1009,7 +1009,7 @@
                 "open_issues": 47,
                 "owner": "nihui",
                 "repo": "rife-ncnn-vulkan",
-                "stars": 1141,
+                "stars": 1143,
                 "topics": [
                   "gpu",
                   "ncnn",
@@ -1566,7 +1566,7 @@
                 "open_issues": 262,
                 "owner": "DayBreak-u",
                 "repo": "chineseocr_lite",
-                "stars": 12367,
+                "stars": 12366,
                 "topics": [
                   "ncnn",
                   "ocr",
@@ -2162,7 +2162,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:52:01.659Z",
+    "last_updated": "2026-11-29T00:25:13.501Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎  A Collection of Awesome NCNN-based Projects",
