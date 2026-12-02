@@ -16,10 +16,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T15:11:17Z",
-            "open_issues": 1334,
+            "open_issues": 1337,
             "owner": "Tencent",
             "repo": "ncnn",
-            "stars": 24128,
+            "stars": 24145,
             "topics": [
               "android",
               "arm-neon",
@@ -58,10 +58,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T15:11:17Z",
-            "open_issues": 1334,
+            "open_issues": 1337,
             "owner": "Tencent",
             "repo": "ncnn",
-            "stars": 24128,
+            "stars": 24145,
             "topics": [
               "android",
               "arm-neon",
@@ -146,7 +146,7 @@
                 "open_issues": 130,
                 "owner": "Linzaer",
                 "repo": "Ultra-Light-Fast-Generic-Face-Detector-1MB",
-                "stars": 7553,
+                "stars": 7554,
                 "topics": [
                   "arm",
                   "face-detection",
@@ -173,7 +173,7 @@
                 "open_issues": 246,
                 "owner": "RangiLyu",
                 "repo": "nanodet",
-                "stars": 6284,
+                "stars": 6285,
                 "topics": [
                   "anchor-free",
                   "android",
@@ -715,11 +715,11 @@
                 "id": 235070415,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-20T06:26:11Z",
+                "last_commit": "2026-12-02T14:20:56Z",
                 "open_issues": 95,
                 "owner": "AaronFeng753",
                 "repo": "Waifu2x-Extension-GUI",
-                "stars": 17285,
+                "stars": 17290,
                 "topics": [
                   "anime",
                   "anime4k",
@@ -981,7 +981,7 @@
                 "open_issues": 183,
                 "owner": "n00mkrad",
                 "repo": "flowframes",
-                "stars": 2106,
+                "stars": 2108,
                 "topics": [
                   "dain",
                   "gui",
@@ -1009,7 +1009,7 @@
                 "open_issues": 47,
                 "owner": "nihui",
                 "repo": "rife-ncnn-vulkan",
-                "stars": 1144,
+                "stars": 1146,
                 "topics": [
                   "gpu",
                   "ncnn",
@@ -2162,7 +2162,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:54:24.450Z",
+    "last_updated": "2026-12-02T15:32:41.083Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎  A Collection of Awesome NCNN-based Projects",
